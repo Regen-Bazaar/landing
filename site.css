@@ -489,3 +489,4 @@ button.btn { cursor: pointer; font-family: var(--serif); }
 [aria-invalid="true"].inp { border: 2px solid #9c2f24; padding: 10px 13px; }
 .lp-form .note[hidden] { display: none !important; }
 .lp-shot img.full { width: 100%; margin: 0; }
+.lp-shot img{height: auto}

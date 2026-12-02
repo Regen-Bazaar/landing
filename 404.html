@@ -40,6 +40,17 @@
     });
     m.addEventListener('click', function (e) { if (e.target.closest('a')) { b.setAttribute('aria-expanded', 'false'); m.hidden = true; } });
   }
+  var chips = [].slice.call(document.querySelectorAll('.lp-index a'));
+  if (chips.length) {
+    var secs = chips.map(function (c) { return document.getElementById(c.getAttribute('href').slice(1)); });
+    var setOn = function (i) { chips.forEach(function (c, k) { c.classList.toggle('on', k === i); if (k === i) c.setAttribute('aria-current', 'location'); else c.removeAttribute('aria-current'); }); };
+    var spy = function () {
+      var cur = 0;
+      secs.forEach(function (s, k) { if (s && s.getBoundingClientRect().top <= 140) cur = k; });
+      setOn(cur);
+    };
+    window.addEventListener('scroll', spy, { passive: true }); spy();
+  }
   document.addEventListener('click', function (e) {
     var el = e.target.closest('[data-ev]');
     if (el && window.gtag) gtag('event', 'cta_click', { cta: el.getAttribute('data-ev'), page: location.pathname });

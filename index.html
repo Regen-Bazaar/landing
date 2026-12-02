@@ -1,530 +1,84 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-385NGNGD7J"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-
-      gtag('config', 'G-385NGNGD7J');
-    </script>
-    <title>Regen Bazaar | Buy verified real-world impact</title>
-    <meta
-      name="description"
-      content="Regen Bazaar turns real-world impact that already happened into tRWI tokens anyone can buy in a stablecoin, with the creator paid in the same transaction. Public beta on test networks."
-    />
-    <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
-    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
-    <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png" />
-    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
-    <meta name="theme-color" content="#1a1206" />
-    <link rel="canonical" href="https://www.regenbazaar.com/" />
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Regen Bazaar" />
-    <meta property="og:title" content="Regen Bazaar | Buy verified real-world impact" />
-    <meta property="og:description" content="Creators report impact they delivered, the platform scores and attests it onchain, and anyone can buy it as tRWI in a stablecoin, with the creator paid in the same transaction. Public beta on test networks: try it." />
-    <meta property="og:url" content="https://www.regenbazaar.com/" />
-    <meta property="og:image" content="https://www.regenbazaar.com/assets/og-card-v2.jpg" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Regen Bazaar: buy real-world impact. Public beta." />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:site" content="@RegenBazaar" />
-    <meta name="twitter:title" content="Regen Bazaar | Buy verified real-world impact" />
-    <meta name="twitter:description" content="Real-world impact, scored, attested onchain and sold as tRWI: anyone can buy it in a stablecoin, with the creator paid in the same transaction. Public beta on test networks." />
-    <meta name="twitter:image" content="https://www.regenbazaar.com/assets/og-card-v2.jpg" />
-    <link rel="preload" href="assets/background.jpg" as="image" fetchpriority="high" />
-    <link rel="preload" href="assets/pp-acma.ttf" as="font" type="font/ttf" crossorigin />
-    <link rel="stylesheet" href="investors.css" />
-    <link rel="stylesheet" href="pages.css" />
-  </head>
-  <body>
-    <!-- ===================== NAV ===================== -->
-    <nav class="nav">
-      <a class="nav-brand" href="#top">
-        <img src="assets/logo.svg" alt="Regen Bazaar" />
-      </a>
-      <div class="nav-links">
-        <a class="navlink" href="#how">How it works</a>
-        <a class="navlink" href="#live">See it live</a>
-        <a class="navlink" href="#roadmap">Roadmap</a>
-        <a class="navlink" href="/ngos">For creators</a>
-        <a class="navlink" href="/investors">For Investors</a>
-        <a class="btn btn-cream" href="https://app.regenbazaar.com" target="_blank" rel="noopener">Try the beta</a>
-      </div>
-    </nav>
-
-    <!-- ===================== HERO ===================== -->
-    <header class="hero" id="top" data-screen-label="Hero">
-      <div class="hero-bg">
-        <img src="assets/background.jpg" alt="" fetchpriority="high" />
-      </div>
-      <div class="wrap">
-        <div class="eyebrow hero-eyebrow reveal">
-          Tokenized Real-World Impact · Public beta
-        </div>
-        <h1 class="display reveal">
-          Buy real-world <span class="accent">impact</span>
-        </h1>
-        <p class="serif-lead hero-sub reveal">
-          Impact that already happened. NGOs, community groups and individuals
-          describe the good they did. Regen Bazaar scores it with a published
-          formula, records it onchain, and anyone can buy it as tRWI, and the
-          creator is paid in the same transaction. Every purchase pays the
-          people who did the work, so doing good can also pay.
-        </p>
-        <div class="hero-cta reveal">
-          <a class="btn btn-green" href="https://app.regenbazaar.com" target="_blank" rel="noopener">Try the beta</a>
-          <a class="btn btn-ghost" href="/ngos">For creators</a>
-        </div>
-        <p class="hero-note reveal">
-          Public beta on three test networks: Arbitrum Sepolia, Robinhood Chain
-          testnet and Celo Sepolia. Test tokens only, no real funds.
-          <a href="https://app.regenbazaar.com/guide" target="_blank" rel="noopener" style="text-decoration: underline">How to try it</a>
-        </p>
-
-        <div class="stat-strip reveal">
-          <div class="stat">
-            <div class="num">3</div>
-            <div class="lab">Test networks, one site</div>
-          </div>
-          <div class="stat">
-            <div class="num">95 to 97.5%</div>
-            <div class="lab">To the creator, in the same transaction</div>
-          </div>
-          <div class="stat">
-            <div class="num">v0.2</div>
-            <div class="lab">Open scoring method</div>
-          </div>
-          <div class="stat">
-            <div class="num">EAS</div>
-            <div class="lab">Onchain record for every report</div>
-          </div>
-        </div>
-      </div>
-    </header>
-
-    <main>
-      <!-- ===================== THREE DOORS ===================== -->
-      <section class="section-pad" id="doors" data-screen-label="Doors">
-        <div class="wrap">
-          <div class="section-head reveal">
-            <div class="eyebrow">Where do you fit?</div>
-            <h2 class="display">One marketplace, three ways in</h2>
-            <p class="serif-lead muted">
-              You buy impact that already happened. The money goes straight to
-              the people who created it, and that is how more impact gets
-              funded: after the result, not before.
-            </p>
-          </div>
-
-          <div class="doors three reveal">
-            <a class="door ngo" href="/ngos">
-              <span class="door-bignum">01</span>
-              <div>
-                <div class="door-tag">For creators</div>
-                <h3>Get paid for impact you delivered</h3>
-                <p>
-                  Describe what you did in plain words. We score it, verify it
-                  and list it as a tRWI that buyers can purchase.
-                </p>
-              </div>
-              <span class="door-cta">For creators <span class="arr">→</span></span>
-            </a>
-
-            <a class="door" href="https://app.regenbazaar.com/marketplace" target="_blank" rel="noopener">
-              <span class="door-bignum">02</span>
-              <div>
-                <div class="door-tag">For buyers</div>
-                <h3>Buy impact you can check</h3>
-                <p>
-                  Pick a verified report, buy a share of it, and keep a token
-                  that links to the onchain record of what you paid for.
-                </p>
-              </div>
-              <span class="door-cta">Open the marketplace <span class="arr">→</span></span>
-            </a>
-
-            <a class="door investor" href="/investors">
-              <span class="door-bignum">03</span>
-              <div>
-                <div class="door-tag">For investors &amp; funds</div>
-                <h3>Back the platform</h3>
-                <p>
-                  The problem, the product, what is built and where it goes
-                  next.
-                </p>
-              </div>
-              <span class="door-cta">See the thesis <span class="arr">→</span></span>
-            </a>
-          </div>
-        </div>
-      </section>
-
-      <!-- ===================== CONCEPT / GLOSSARY ===================== -->
-      <section class="section-pad bg-ink2" id="concept" data-screen-label="Concept">
-        <div class="wrap">
-          <div class="section-head reveal">
-            <div class="eyebrow">The idea in four words</div>
-            <h2 class="display">Impact, made into an asset</h2>
-          </div>
-          <div class="concept reveal">
-            <div class="term">
-              <div class="t-key">tRWI</div>
-              <div class="t-def">
-                Tokenized Real-World Impact. A token for a verified impact
-                report, split into editions that many buyers can own.
-              </div>
-            </div>
-            <div class="term">
-              <div class="t-key">Impact Value</div>
-              <div class="t-def">
-                Regen Bazaar's own relative index from a published method (v0.2):
-                a score per impact area, in physical units. Not a certification.
-              </div>
-            </div>
-            <div class="term">
-              <div class="t-key">EAS</div>
-              <div class="t-def">
-                Ethereum Attestation Service. The onchain record of each
-                approved report, checked before any token is minted.
-              </div>
-            </div>
-            <div class="term">
-              <div class="t-key">USDG</div>
-              <div class="t-def">
-                A stablecoin issued by Paxos. Buyers pay in it; the
-                creator receives it directly.
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- ===================== HOW IT WORKS ===================== -->
-      <section class="section-pad" id="how" data-screen-label="How it works">
-        <div class="wrap">
-          <div class="section-head reveal">
-            <div class="eyebrow">How it works</div>
-            <h2 class="display">From a plain report to sold impact</h2>
-            <p class="serif-lead muted">
-              Six steps. The AI only reads the report; a fixed formula does the
-              scoring and a person approves.
-            </p>
-          </div>
-
-          <div class="flow six reveal">
-            <div class="flow-step">
-              <div class="snum">01</div>
-              <h4>Report</h4>
-              <div class="stag">Creator</div>
-              <p>The creator describes what they did in plain words: what, how many, where.</p>
-            </div>
-            <div class="flow-step">
-              <div class="snum">02</div>
-              <h4>Extract</h4>
-              <div class="stag">AI</div>
-              <p>AI pulls out the actions and numbers. It never sets the score.</p>
-            </div>
-            <div class="flow-step hl">
-              <div class="snum">03</div>
-              <h4>Score</h4>
-              <div class="stag">Published method</div>
-              <p>Actions become physical units (tCO₂e, kg, people) and each impact area gets a score, with a source for every weight.</p>
-            </div>
-            <div class="flow-step">
-              <div class="snum">04</div>
-              <h4>Review</h4>
-              <div class="stag">Validator</div>
-              <p>A validator checks the proof links and photos, sets the proof level (P1 to P4) and approves or sends it back.</p>
-            </div>
-            <div class="flow-step">
-              <div class="snum">05</div>
-              <h4>Attest</h4>
-              <div class="stag">Onchain</div>
-              <p>The report is recorded onchain with EAS and gets its own generated tRWI artwork.</p>
-            </div>
-            <div class="flow-step">
-              <div class="snum">06</div>
-              <h4>Buy</h4>
-              <div class="stag">Buyers</div>
-              <p>A buyer buys editions in USDG; the creator, the platform and any partner are paid in the same transaction.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- ===================== SEE IT LIVE ===================== -->
-      <section class="section-pad bg-ink2" id="live" data-screen-label="See it live">
-        <div class="wrap">
-          <div class="section-head reveal">
-            <div class="eyebrow">See it live</div>
-            <h2 class="display">The beta, as it is today</h2>
-            <p class="serif-lead muted">
-              Real screens from app.regenbazaar.com. The listings are test data.
-            </p>
-          </div>
-
-          <div class="shots reveal">
-            <a class="shot" href="https://app.regenbazaar.com/marketplace" target="_blank" rel="noopener">
-              <img src="assets/app-marketplace.jpg" alt="Regen Bazaar marketplace with tRWI cards" loading="lazy" width="1280" height="720" />
-              <figcaption>
-                <h4>Marketplace</h4>
-                <p>Verified reports as tRWI cards, priced in USDG.</p>
-              </figcaption>
-            </a>
-            <a class="shot" href="https://app.regenbazaar.com/marketplace" target="_blank" rel="noopener">
-              <img src="assets/app-proof-v02.jpg" alt="A tRWI report with its environment score, physical units and proof level" loading="lazy" width="1280" height="720" />
-              <figcaption>
-                <h4>Proof</h4>
-                <p>Scores per impact area in physical units, the proof level and the onchain record behind them.</p>
-              </figcaption>
-            </a>
-            <a class="shot" href="https://app.regenbazaar.com/tokenize" target="_blank" rel="noopener">
-              <img src="assets/app-tokenize-v02.jpg" alt="The step-by-step report form with a live score preview" loading="lazy" width="1280" height="720" />
-              <figcaption>
-                <h4>Report form</h4>
-                <p>A step-by-step form: what was done, where, and the proof, with a live preview of the scores.</p>
-              </figcaption>
-            </a>
-          </div>
-
-          <div class="hero-cta section-link reveal">
-            <a class="btn btn-green" href="https://app.regenbazaar.com" target="_blank" rel="noopener">Try the beta</a>
-            <a class="btn btn-ghost" href="https://app.regenbazaar.com/guide" target="_blank" rel="noopener">Read the guide</a>
-          </div>
-        </div>
-      </section>
-
-      <!-- ===================== TRUST ===================== -->
-      <section class="section-pad" id="trust" data-screen-label="Trust">
-        <div class="wrap">
-          <div class="section-head reveal">
-            <div class="eyebrow">Check it yourself</div>
-            <h2 class="display">Nothing to take on trust</h2>
-          </div>
-
-          <div class="grid cols-4 reveal">
-            <a class="card" href="https://arbitrum-sepolia.blockscout.com/address/0x79E4bEAF41F415cE3DF55DaDe3F86423e5399030?tab=contract" target="_blank" rel="noopener">
-              <div class="knum">01</div>
-              <h4>Verified contracts</h4>
-              <p>Source code published on the block explorers, with 61 automated tests.</p>
-              <span class="go">Blockscout ↗</span>
-            </a>
-            <a class="card" href="https://explorer.testnet.chain.robinhood.com/tx/0xea4a18d20c2fc3c4ed2a46ef7681129a99b905118745ff2de9ad95609ca2ba77" target="_blank" rel="noopener">
-              <div class="knum">02</div>
-              <h4>A real USDG purchase</h4>
-              <p>Test Paxos USDG on Robinhood Chain testnet: 97.5% to the creator (no partner on this sale) in one transaction.</p>
-              <span class="go">Transaction ↗</span>
-            </a>
-            <a class="card" href="https://app.regenbazaar.com/methodology" target="_blank" rel="noopener">
-              <div class="knum">03</div>
-              <h4>Open methodology</h4>
-              <p>The method and every weight are public, each with its source or marked as an estimate. Methodology v0.2, not a certification.</p>
-              <span class="go">Methodology ↗</span>
-            </a>
-            <a class="card" href="https://github.com/Regen-Bazaar/regenbazaar-beta" target="_blank" rel="noopener">
-              <div class="knum">04</div>
-              <h4>Open code</h4>
-              <p>The app, the scoring engine and the contracts are on GitHub.</p>
-              <span class="go">GitHub ↗</span>
-            </a>
-          </div>
-        </div>
-      </section>
-
-      <!-- ===================== ROADMAP ===================== -->
-      <section class="section-pad bg-ink2" id="roadmap" data-screen-label="Roadmap">
-        <div class="wrap">
-          <div class="section-head reveal">
-            <div class="eyebrow">Roadmap</div>
-            <h2 class="display">Where it goes next</h2>
-            <p class="serif-lead muted">
-              Ordered by priority, no dates. Everything today runs on test
-              networks.
-            </p>
-          </div>
-
-          <div class="roadmap six reveal">
-            <div class="phase done">
-              <div class="ph">Phase 01</div>
-              <h5>Public beta and feedback</h5>
-              <p>Open testing with the community; fix every step where testers get stuck.</p>
-              <span class="status">Now</span>
-            </div>
-            <div class="phase done">
-              <div class="ph">Phase 02</div>
-              <h5>Trust: methodology and proof</h5>
-              <p>Live: methodology v0.2 with a source for every weight, proof levels, US dollar prices set by the impact. Next: expert review, automatic map checks.</p>
-              <span class="status">Now</span>
-            </div>
-            <div class="phase">
-              <div class="ph">Phase 03</div>
-              <h5>Onboarding without crypto</h5>
-              <p>Sign in by email or Telegram, organisation profiles and teams, simple payouts.</p>
-              <span class="status">Next</span>
-            </div>
-            <div class="phase">
-              <div class="ph">Phase 04</div>
-              <h5>Buyers, companies and AI agents</h5>
-              <p>Card payments on a phone, a company portal with impact reports, an API for AI agents.</p>
-              <span class="status">Later</span>
-            </div>
-            <div class="phase">
-              <div class="ph">Phase 05</div>
-              <h5>Validator network and community</h5>
-              <p>Independent validators with public track records, appeals, community rules.</p>
-              <span class="status">Later</span>
-            </div>
-            <div class="phase">
-              <div class="ph">Phase 06</div>
-              <h5>Real funds, after an audit</h5>
-              <p>External security audit, multisig admin, legal review, launch with pilot partners first.</p>
-              <span class="status">Later</span>
-            </div>
-          </div>
-
-          <div class="hero-cta section-link reveal">
-            <a class="btn btn-ghost" href="https://app.regenbazaar.com/roadmap" target="_blank" rel="noopener">Full roadmap</a>
-          </div>
-        </div>
-      </section>
-
-      <!-- ===================== PILOTS + BACKERS ===================== -->
-      <section class="section-pad" id="proof" data-screen-label="Pilots">
-        <div class="wrap">
-          <div class="section-head reveal">
-            <div class="eyebrow">Where it started</div>
-            <h2 class="display">Pilots before the platform</h2>
-            <p class="serif-lead muted">
-              Two single-organisation pilots tested the model before Regen
-              Bazaar was built. The figures are the partners' own impact.
-            </p>
-          </div>
-
-          <div class="mini-cases reveal">
-            <a class="mini-case" href="https://ecothailand.regenbazaar.com/" target="_blank" rel="noopener">
-              <div class="mc-img"><img src="assets/ecothailand.jpg" alt="EcoThailand" loading="lazy" /></div>
-              <div>
-                <h4>EcoThailand <span class="mc-visit">↗</span></h4>
-                <div class="mc-org">EcoThailand Foundation · pilot on Celo</div>
-                <div class="mc-stats">
-                  <span class="chip">2.5 t CO₂ (partner's own estimate)</span>
-                  <span class="chip">1,000+ students</span>
-                  <span class="chip">200 trees</span>
-                </div>
-              </div>
-            </a>
-            <a class="mini-case" href="https://cleanphangan.regenbazaar.com/" target="_blank" rel="noopener">
-              <div class="mc-img"><img src="assets/cleanphangan.jpg" alt="Clean Phangan" loading="lazy" /></div>
-              <div>
-                <h4>Clean Phangan <span class="mc-visit">↗</span></h4>
-                <div class="mc-org">Clean Phangan Community · pilot on Optimism</div>
-                <div class="mc-stats">
-                  <span class="chip">205+ cleanups</span>
-                  <span class="chip">90+t waste</span>
-                  <span class="chip">5,000+ people</span>
-                </div>
-              </div>
-            </a>
-          </div>
-
-          <hr class="rule reveal" style="margin: 3rem 0 2rem" />
-
-          <div class="eyebrow reveal" style="margin-bottom: 1.5rem">
-            Supported across the regenerative ecosystem
-          </div>
-          <div class="backers reveal">
-            <div class="backer">
-              <img src="assets/sup-octant.svg" alt="Octant" /><div class="bn">Octant</div>
-            </div>
-            <div class="backer">
-              <img src="assets/sup-celo.svg" alt="Celo Public Goods" /><div class="bn">Celo Public Goods</div>
-            </div>
-            <div class="backer">
-              <img src="assets/sup-gitcoin.svg" alt="Gitcoin" /><div class="bn">Gitcoin QF</div>
-            </div>
-            <div class="backer">
-              <img src="assets/sup-giveth.svg" alt="Giveth" /><div class="bn">Giveth QF</div>
-            </div>
-            <div class="backer">
-              <img src="assets/sup-metapool.svg" alt="Meta Pool APAC round" /><div class="bn">Meta Pool APAC</div>
-            </div>
-            <div class="backer">
-              <img src="assets/sup-arbitrum.svg" alt="Glo Dollar × Arbitrum DAO round" /><div class="bn">Glo Dollar × Arbitrum</div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- ===================== FINAL CTA ===================== -->
-      <section class="section-pad bg-ink2" data-screen-label="Closing">
-        <div class="wrap closing reveal">
-          <div class="eyebrow" style="justify-content: center">Get started</div>
-          <h2 class="display">Try it in a few minutes</h2>
-          <div class="hero-cta">
-            <a class="btn btn-green" href="https://app.regenbazaar.com" target="_blank" rel="noopener">Try the beta</a>
-            <a class="btn btn-cream" href="/ngos">I create impact</a>
-            <a class="btn btn-ghost" href="/investors">I'm an investor</a>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <!-- ===================== FOOTER ===================== -->
-    <footer class="foot">
-      <div class="wrap">
-        <div class="foot-grid">
-          <a class="nav-brand" href="#top">
-            <img src="assets/logo.svg" alt="Regen Bazaar" style="width: 64px" />
-          </a>
-          <div class="foot-links">
-            <a href="https://app.regenbazaar.com" target="_blank" rel="noopener">App</a>
-            <a href="https://app.regenbazaar.com/guide" target="_blank" rel="noopener">Guide</a>
-            <a href="https://app.regenbazaar.com/roadmap" target="_blank" rel="noopener">Roadmap</a>
-            <a href="https://github.com/Regen-Bazaar" target="_blank" rel="noopener">GitHub</a>
-            <a href="/ngos">For creators</a>
-            <a href="/investors">For Investors</a>
-          </div>
-          <div class="socials">
-            <a href="mailto:info@regenbazaar.com" aria-label="Email">
-              <img src="assets/icon-mail.svg" alt="Email" />
-            </a>
-            <a href="https://x.com/RegenBazaar" target="_blank" rel="noopener" aria-label="X">
-              <img src="assets/icon-x.svg" alt="X" />
-            </a>
-            <a href="https://t.me/regen_bazaar" target="_blank" rel="noopener" aria-label="Telegram">
-              <img src="assets/icon-tg.svg" alt="Telegram" />
-            </a>
-          </div>
-        </div>
-        <p class="disclaimer">
-          Public beta on test networks; no real funds. Impact Value is
-          Regen Bazaar's own relative index (methodology v0.2), not a certification.
-          © 2026 Regen Bazaar.
-        </p>
-        <p class="disclaimer" style="margin-top:8px">Built by <a href="https://paulburg.com/" target="_blank" rel="noopener noreferrer" style="color:inherit">Paul Burg</a></p>
-      </div>
-    </footer>
-
-    <script>
-      const io = new IntersectionObserver(
-        (entries) => {
-          entries.forEach((e) => {
-            if (e.isIntersecting) {
-              e.target.classList.add("in");
-              io.unobserve(e.target);
-            }
-          });
-        },
-        { threshold: 0.12, rootMargin: "0px 0px -8% 0px" }
-      );
-      document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
-    </script>
-  </body>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-385NGNGD7J"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-385NGNGD7J');
+</script>
+<title>Regen Bazaar | You buy impact that already happened</title>
+<meta name="description" content="Creators tokenize real-world impact they have already delivered. You buy editions of it as tokens with an on-chain record, and the creator is paid in the same transaction. Test version on test networks.">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta name="theme-color" content="#f5efdc">
+<link rel="canonical" href="https://www.regenbazaar.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Regen Bazaar">
+<meta property="og:title" content="Regen Bazaar | You buy impact that already happened">
+<meta property="og:description" content="Real-world impact, tokenized. The creator is paid in the same transaction. Test version on test networks.">
+<meta property="og:url" content="https://www.regenbazaar.com/">
+<meta property="og:image" content="https://www.regenbazaar.com/assets/og-card-v3.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Regen Bazaar: you buy impact that already happened. Test version.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@RegenBazaar">
+<meta name="twitter:title" content="Regen Bazaar | You buy impact that already happened">
+<meta name="twitter:description" content="Real-world impact, tokenized. The creator is paid in the same transaction. Test version on test networks.">
+<meta name="twitter:image" content="https://www.regenbazaar.com/assets/og-card-v3.jpg">
+<link rel="preload" href="/assets/pp-acma.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="/assets/eb-garamond.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="/site.css">
+</head>
+<body class="lp">
+<a class="skip" href="#main">Skip to content</a>
+<header class="lp-nav"><a class="brand" href="/" aria-label="Regen Bazaar, home"><svg class="logo" viewBox="0 0 73 32" aria-label="Regen Bazaar"><path d="M70.9416 6.10202C70.9416 2.66277 67.7924 0.0108147 59.7122 0.0108147H0V0.922421H59.2564C61.8669 0.922421 63.7316 2.62133 63.7316 6.22633C63.7316 9.83133 62.1155 12.6436 59.1321 12.6436H40.536V13.5552H59.1321C62.8614 13.5552 64.1874 17.2899 64.1874 21.9723C64.1874 26.8618 62.2813 31.047 59.0492 31.047H49.544V32H60.0851C67.5437 32 72.2675 27.7735 72.2675 21.9723C72.2675 16.0468 67.9167 13.6381 61.8669 12.9751C68.1653 12.4364 70.9416 9.58271 70.9416 6.10202Z"/><path d="M9.65639 31.9892V0H27.0238H27.9462C36.0678 0 43.721 2.56908 43.721 6.38126C43.721 10.2349 40.2403 12.804 33.9005 13.1355C37.9199 13.6741 42.9337 16.699 45.6686 27.3068L46.8702 31.9892H37.8784C36.8011 20.967 31.5098 13.5498 27.1589 13.4255H17.6123V31.9892H9.65639ZM17.6123 12.6797H27.1589C29.6037 12.7625 36.511 10.6493 36.511 6.54701C36.511 2.69339 30.4018 0.911603 27.6147 0.911607H27.0238H17.6123V12.6797Z"/></svg><span class="wm">Regen Bazaar</span></a><span class="sp"></span>
+<nav class="mainnav" aria-label="Main"><a href="/#how">How it works</a><a href="/ngos">For creators</a><a href="/investors">For investors</a><a href="/#roadmap">Roadmap</a></nav><a class="btn secondary" href="https://app.regenbazaar.com" target="_blank" rel="noopener" data-ev="nav_open_app">Open the app</a>
+<button class="iconbtn menubtn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><span class="o"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></span><span class="c"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></span></button></header>
+<nav class="lp-menu" id="menu" aria-label="Menu" hidden><a href="/#how"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4 6l1 1 2-2M4 12l1 1 2-2M4 18l1 1 2-2"/></svg>How it works</a><a href="/ngos"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V11"/><path d="M12 13C12 9 9 7 5 7c0 4 3 6 7 6z"/><path d="M12 11c0-4 3-6 7-6 0 4-3 6-7 6z"/></svg>For creators</a><a href="/investors"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l9 5-9 5-9-5z"/><path d="M3 14l9 5 9-5"/></svg>For investors</a><a href="/#roadmap"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 9.500h16M8 3v4M16 3v4"/></svg>Roadmap</a><a class="btn primary block" href="https://app.regenbazaar.com" target="_blank" rel="noopener" data-ev="menu_open_app"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9l1.500-5h13L20 9"/><path d="M5 9v11h14V9"/><path d="M4 9h16"/><path d="M9.500 20v-6h5v6"/></svg>Open the app</a></nav><main class="wrap" id="main">
+<div class="lp-hero"><div><h1>You buy impact that already happened</h1><p class="sub">Creators tokenize real-world impact they have already delivered. You buy editions of it as tokens with an on-chain record, and the creator is paid in the same transaction.</p>
+<div class="lp-cta"><a class="btn primary" href="https://app.regenbazaar.com/marketplace" target="_blank" rel="noopener" data-ev="hero_buy"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9l1.500-5h13L20 9"/><path d="M5 9v11h14V9"/><path d="M4 9h16"/><path d="M9.500 20v-6h5v6"/></svg>Buy impact</a><a class="btn secondary" href="/ngos" data-ev="hero_tokenize"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6v12M6 12h12"/></svg>Tokenize my impact</a></div>
+<div class="facts"><span class="fact"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.500"/><path d="M3.500 12h17M12 3.500c3 3 3 14 0 17M12 3.500c-3 3-3 14 0 17"/></svg>3 test networks</span><span class="fact"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18"/><circle cx="16.500" cy="14.500" r="1"/></svg>95 to 97.5% to the creator</span><span class="fact"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4s6 6 6 10a6 6 0 0 1-12 0c0-4 6-10 6-10z"/></svg>test version, no real money</span></div>
+<a class="textlink" href="https://app.regenbazaar.com/guide" target="_blank" rel="noopener"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11"/></svg>How to try it in 5 minutes</a></div>
+<div class="lp-live"><div class="list live"><a class="rowlink" href="https://app.regenbazaar.com/marketplace" target="_blank" rel="noopener"><article class="card row"><span class="emblem" style=""><svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="g0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e4e7f7"/><stop offset="1" stop-color="#cdd3f0"/></linearGradient></defs><rect width="100" height="100" fill="url(#g0)"/><circle cx="44.8" cy="42.6" r="6.6" fill="#4a56c9" opacity="0.24"/><circle cx="42.6" cy="67.2" r="2.1" fill="#d8b85a" opacity="0.44"/><circle cx="36.1" cy="6.3" r="8.8" fill="#7f8cff" opacity="0.23"/><circle cx="33.7" cy="42.5" r="10.4" fill="#7f8cff" opacity="0.37"/><circle cx="25.5" cy="77.2" r="5.5" fill="#d8b85a" opacity="0.38"/><circle cx="91.3" cy="26.0" r="4.0" fill="#7f8cff" opacity="0.37"/><circle cx="23.4" cy="15.4" r="7.3" fill="#4a56c9" opacity="0.20"/><circle cx="94.8" cy="56.6" r="9.0" fill="#d8b85a" opacity="0.38"/><circle cx="29.8" cy="47.8" r="7.3" fill="#7f8cff" opacity="0.30"/><circle cx="73.9" cy="78.5" r="4.0" fill="#4a56c9" opacity="0.21"/><circle cx="59.8" cy="1.8" r="5.6" fill="#4a56c9" opacity="0.20"/><circle cx="36.6" cy="48.7" r="5.1" fill="#d8b85a" opacity="0.45"/><circle cx="39.9" cy="54.1" r="7.5" fill="#b3bbff" opacity="0.40"/><circle cx="26.9" cy="40.8" r="4.3" fill="#d8b85a" opacity="0.48"/><circle cx="55.4" cy="7.5" r="3.9" fill="#b3bbff" opacity="0.36"/><circle cx="94.8" cy="54.1" r="2.0" fill="#d8b85a" opacity="0.34"/><path d="M50.00 23.00 A27 27 0 1 1 49.97 23.00" fill="none" stroke="#C5192D" stroke-width="5" stroke-linecap="round"/><g transform="translate(38 38)" fill="none" stroke="#353d96" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11.500V16c0 1.500 2.700 3 6 3s6-1.500 6-3v-4.500"/><path d="M22 9v6"/></g></svg></span><div><h3>Swimming lessons for village children, Hoa Vang, Da Nang</h3><div style="display:flex;justify-content:space-between;gap:6px;align-items:flex-start"><span class="place"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6-5.500-6-10.500a6 6 0 0 1 12 0C18 15.500 12 21 12 21z"/><circle cx="12" cy="10.500" r="2"/></svg>Da Nang, Vietnam</span><span class="ivchip" title="Impact Value">IV 50.5</span></div><div class="facts"><span class="fact"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.500 2.700-6 6-6s6 2.500 6 6"/><circle cx="17" cy="9" r="2.500"/><path d="M16.500 14.200c2.800.3 4.500 2.400 4.500 5.800"/></svg>9 teachers</span><span class="fact"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11.500V16c0 1.500 2.700 3 6 3s6-1.500 6-3v-4.500"/><path d="M22 9v6"/></svg>230 students</span></div><div class="foot"><span class="proof"><span class="pips"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span>Proof 2 of 4</span><span class="price">0.404 <small>tUSDG</small></span></div></div></article></a><a class="rowlink" href="https://app.regenbazaar.com/marketplace" target="_blank" rel="noopener"><article class="card row"><span class="emblem" style=""><svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e4e7f7"/><stop offset="1" stop-color="#cdd3f0"/></linearGradient></defs><rect width="100" height="100" fill="url(#g1)"/><circle cx="19.9" cy="85.1" r="3.3" fill="#d8b85a" opacity="0.40"/><circle cx="68.9" cy="26.3" r="10.3" fill="#7f8cff" opacity="0.37"/><circle cx="69.8" cy="58.7" r="4.6" fill="#d8b85a" opacity="0.27"/><circle cx="73.0" cy="64.2" r="5.3" fill="#b3bbff" opacity="0.45"/><circle cx="86.6" cy="45.5" r="9.9" fill="#7f8cff" opacity="0.38"/><circle cx="33.4" cy="4.8" r="9.9" fill="#7f8cff" opacity="0.34"/><circle cx="49.4" cy="7.5" r="9.5" fill="#b3bbff" opacity="0.24"/><circle cx="6.8" cy="48.9" r="4.8" fill="#b3bbff" opacity="0.27"/><circle cx="55.3" cy="95.7" r="7.1" fill="#7f8cff" opacity="0.34"/><circle cx="32.5" cy="53.7" r="9.2" fill="#b3bbff" opacity="0.36"/><circle cx="53.4" cy="65.7" r="6.5" fill="#7f8cff" opacity="0.46"/><circle cx="59.7" cy="64.1" r="7.0" fill="#b3bbff" opacity="0.47"/><circle cx="91.7" cy="2.1" r="8.6" fill="#7f8cff" opacity="0.38"/><circle cx="64.0" cy="97.5" r="8.6" fill="#d8b85a" opacity="0.42"/><circle cx="23.2" cy="68.6" r="10.6" fill="#7f8cff" opacity="0.46"/><circle cx="68.5" cy="79.3" r="5.1" fill="#d8b85a" opacity="0.28"/><path d="M50.00 23.00 A27 27 0 1 1 49.97 23.00" fill="none" stroke="#C5192D" stroke-width="5" stroke-linecap="round"/><g transform="translate(38 38)" fill="none" stroke="#353d96" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11.500V16c0 1.500 2.700 3 6 3s6-1.500 6-3v-4.500"/><path d="M22 9v6"/></g></svg></span><div><h3>Swimming lessons for children, Son Tra, Da Nang</h3><div style="display:flex;justify-content:space-between;gap:6px;align-items:flex-start"><span class="place"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6-5.500-6-10.500a6 6 0 0 1 12 0C18 15.500 12 21 12 21z"/><circle cx="12" cy="10.500" r="2"/></svg>Da Nang, Vietnam</span><span class="ivchip" title="Impact Value">IV 54</span></div><div class="facts"><span class="fact"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.500 2.700-6 6-6s6 2.500 6 6"/><circle cx="17" cy="9" r="2.500"/><path d="M16.500 14.200c2.800.3 4.500 2.400 4.500 5.800"/></svg>12 teachers</span><span class="fact"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11.500V16c0 1.500 2.700 3 6 3s6-1.500 6-3v-4.500"/><path d="M22 9v6"/></svg>240 students</span></div><div class="foot"><span class="proof"><span class="pips"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span>Proof 2 of 4</span><span class="price">0.432 <small>tUSDG</small></span></div></div></article></a><a class="rowlink" href="https://app.regenbazaar.com/marketplace" target="_blank" rel="noopener"><article class="card row"><span class="emblem" style=""><svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e4e7f7"/><stop offset="1" stop-color="#cdd3f0"/></linearGradient></defs><rect width="100" height="100" fill="url(#g2)"/><circle cx="72.0" cy="3.9" r="6.1" fill="#7f8cff" opacity="0.41"/><circle cx="48.1" cy="48.7" r="3.5" fill="#4a56c9" opacity="0.35"/><circle cx="19.5" cy="8.4" r="8.4" fill="#4a56c9" opacity="0.42"/><circle cx="88.0" cy="32.4" r="8.2" fill="#4a56c9" opacity="0.38"/><circle cx="52.6" cy="83.2" r="6.9" fill="#7f8cff" opacity="0.44"/><circle cx="31.0" cy="93.7" r="8.9" fill="#4a56c9" opacity="0.39"/><circle cx="15.4" cy="36.8" r="8.5" fill="#7f8cff" opacity="0.18"/><circle cx="47.8" cy="86.3" r="7.4" fill="#b3bbff" opacity="0.42"/><circle cx="58.4" cy="58.2" r="2.6" fill="#4a56c9" opacity="0.34"/><circle cx="83.9" cy="41.3" r="6.2" fill="#4a56c9" opacity="0.35"/><circle cx="77.6" cy="85.5" r="8.0" fill="#4a56c9" opacity="0.39"/><circle cx="70.0" cy="46.6" r="10.8" fill="#d8b85a" opacity="0.39"/><circle cx="67.7" cy="95.3" r="8.9" fill="#7f8cff" opacity="0.20"/><circle cx="53.8" cy="86.6" r="5.1" fill="#b3bbff" opacity="0.27"/><circle cx="46.3" cy="55.2" r="7.2" fill="#4a56c9" opacity="0.41"/><circle cx="17.3" cy="95.3" r="7.8" fill="#d8b85a" opacity="0.41"/><path d="M50.00 23.00 A27 27 0 1 1 49.97 23.00" fill="none" stroke="#C5192D" stroke-width="5" stroke-linecap="round"/><g transform="translate(38 38)" fill="none" stroke="#353d96" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11.500V16c0 1.500 2.700 3 6 3s6-1.500 6-3v-4.500"/><path d="M22 9v6"/></g></svg></span><div><h3>Water safety lessons for children, Thanh Khe, Da Nang</h3><div style="display:flex;justify-content:space-between;gap:6px;align-items:flex-start"><span class="place"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6-5.500-6-10.500a6 6 0 0 1 12 0C18 15.500 12 21 12 21z"/><circle cx="12" cy="10.500" r="2"/></svg>Da Nang, Vietnam</span><span class="ivchip" title="Impact Value">IV 49</span></div><div class="facts"><span class="fact"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.500 2.700-6 6-6s6 2.500 6 6"/><circle cx="17" cy="9" r="2.500"/><path d="M16.500 14.200c2.800.3 4.500 2.400 4.500 5.800"/></svg>10 teachers</span><span class="fact"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11.500V16c0 1.500 2.700 3 6 3s6-1.500 6-3v-4.500"/><path d="M22 9v6"/></svg>220 students</span></div><div class="foot"><span class="proof"><span class="pips"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span>Proof 2 of 4</span><span class="price">0.392 <small>tUSDG</small></span></div></div></article></a></div><span class="label">From the app on 2 Dec 2026, test data. Price is for one edition, in test dollars (tUSDG). IV is Impact Value; proof goes from 1 to 4.</span><a class="textlink" href="https://app.regenbazaar.com/marketplace" target="_blank" rel="noopener" data-ev="see_all"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9l1.500-5h13L20 9"/><path d="M5 9v11h14V9"/><path d="M4 9h16"/><path d="M9.500 20v-6h5v6"/></svg>See all 25 on Arbitrum Sepolia</a></div></div>
+<nav class="lp-index" aria-label="On this page"><a class="chip" href="#ways">Three ways in</a><a class="chip" href="#how">How it works</a><a class="chip" href="#app">The app</a><a class="chip" href="#roadmap">Roadmap</a><a class="chip" href="#pilots">Pilots</a></nav>
+<section class="lp-sec" id="ways"><div class="lp-head"><h2>Three ways in</h2></div><div class="lp-ways"><a class="card lp-way" href="https://app.regenbazaar.com/marketplace" target="_blank" rel="noopener" data-ev="way_buy"><span class="medal"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9l1.500-5h13L20 9"/><path d="M5 9v11h14V9"/><path d="M4 9h16"/><path d="M9.500 20v-6h5v6"/></svg></span><div><h3>Buy impact you can check</h3><p>Pick a verified impact and buy editions. Each links to its on-chain record; keep it or retire it in your name.</p></div><span class="textlink"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>Open the marketplace</span></a><a class="card lp-way" href="/ngos" data-ev="way_creators"><span class="medal"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V11"/><path d="M12 13C12 9 9 7 5 7c0 4 3 6 7 6z"/><path d="M12 11c0-4 3-6 7-6 0 4-3 6-7 6z"/></svg></span><div><h3>Get paid for impact you delivered</h3><p>Six short steps, saved as a draft. Paid on every sale.</p></div><span class="textlink"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>For creators</span></a><a class="card lp-way" href="/investors" data-ev="way_investors"><span class="medal"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l9 5-9 5-9-5z"/><path d="M3 14l9 5 9-5"/></svg></span><div><h3>For investors</h3><p>The problem, the product, traction and the round we are raising.</p></div><span class="textlink"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>Read the investor overview</span></a></div></section>
+<section class="lp-sec" id="how"><div class="lp-head"><h2>How it works</h2><p class="lp-lead">AI reads the report, a published formula scores it, and a validator checks the proof before anything is listed.</p></div>
+<ol class="lp-how"><li><span class="icbox"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V11"/><path d="M12 13C12 9 9 7 5 7c0 4 3 6 7 6z"/><path d="M12 11c0-4 3-6 7-6 0 4-3 6-7 6z"/></svg></span><span><b>Do</b>the work on the ground</span></li><li><span class="icbox"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l1.500-2h7L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.500"/></svg></span><span><b>Show</b>the proof</span></li><li><span class="icbox"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3.500 8-7 10-3.500-2-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></span><span><b>Verified</b>by a validator</span></li><li><span class="icbox"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18"/><circle cx="16.500" cy="14.500" r="1"/></svg></span><span><b>Sold</b>creator paid at once</span></li></ol>
+<span class="hint"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg>Tokens are created only when someone buys. Each sale pays the creator 97.5%, or 95% when a partner brought the impact. One impact lives on one network and is never counted twice.</span></section>
+<div class="lp-terms"><div class="card lp-term"><span class="icbox"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7.800 4.500v9L12 21l-7.800-4.500v-9z"/><path d="M9 12l2 2 4-4"/></svg></span><span><b>tRWI</b><span class="label">One verified piece of work as a token, split into 100 editions</span></span></div><a class="card lp-term" href="https://app.regenbazaar.com/methodology" target="_blank" rel="noopener"><span class="icbox"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="10" r="6"/><path d="M9 15.500L8 21l4-2 4 2-1-5.500"/><path d="M9.500 10l2 2 3-3.500"/></svg></span><span><b>Impact Value</b><span class="label">Our index of the result, compared only inside one impact area. How it is scored</span></span></a><div class="card lp-term"><span class="icbox"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg></span><span><b>Retire</b><span class="label">Keep an edition in your name for good; it is never sold again</span></span></div></div>
+<section class="lp-sec"><div class="lp-head"><h2>In the test version so far</h2><span class="label">Test data from the app, all three test networks, 2 Dec 2026. Updated with each landing release.</span></div><div class="lp-counts"><div class="card stat"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3.500 8-7 10-3.500-2-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg><span class="num">34</span><span class="label">verified impacts</span></div><div class="card stat"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.500 2.700-6 6-6s6 2.500 6 6"/><circle cx="17" cy="9" r="2.500"/><path d="M16.500 14.200c2.800.3 4.500 2.400 4.500 5.800"/></svg><span class="num">6</span><span class="label">creators</span></div><div class="card stat"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M10 7V4h4v3M7 7l1 13h8l1-13"/></svg><span class="num">10,765</span><span class="label">kg of waste</span></div><div class="card stat"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V11"/><path d="M12 13C12 9 9 7 5 7c0 4 3 6 7 6z"/><path d="M12 11c0-4 3-6 7-6 0 4-3 6-7 6z"/></svg><span class="num">29,400</span><span class="label">mangroves</span></div><div class="card stat"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.500 2.700-6 6-6s6 2.500 6 6"/><circle cx="17" cy="9" r="2.500"/><path d="M16.500 14.200c2.800.3 4.500 2.400 4.500 5.800"/></svg><span class="num">390</span><span class="label">volunteers</span></div><div class="card stat"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11.500V16c0 1.500 2.700 3 6 3s6-1.500 6-3v-4.500"/><path d="M22 9v6"/></svg><span class="num">1,385</span><span class="label">students</span></div></div></section>
+<section class="lp-sec" id="app"><div class="lp-head row2"><div class="lp-head"><h2>The app today</h2><p class="lp-lead">Real screens from app.regenbazaar.com. Listings are test data.</p></div><a class="textlink" href="https://app.regenbazaar.com/guide" target="_blank" rel="noopener"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11"/></svg>Read the guide</a></div><div class="lp-shots"><a class="card lp-shot" href="https://app.regenbazaar.com/marketplace" target="_blank" rel="noopener"><span class="crop"><img src="/assets/app-market-v3.jpg" alt="Marketplace screen of the app" width="1280" height="800"></span><div><b>Marketplace</b><span class="label">Verified impacts with price, proof and Impact Value</span></div></a><a class="card lp-shot" href="https://app.regenbazaar.com/tokenize" target="_blank" rel="noopener"><span class="crop"><img src="/assets/app-tokenize-v3.jpg" alt="Tokenize screen of the app" width="1280" height="800"></span><div><b>Tokenize</b><span class="label">Six steps from your words to a listing</span></div></a><a class="card lp-shot" href="https://app.regenbazaar.com/my-impacts" target="_blank" rel="noopener"><span class="crop"><img src="/assets/app-myimpact-v3.jpg" alt="My impact screen of the app" width="1280" height="800"></span><div><b>My impact</b><span class="label">Levels per area, badges and what you retired</span></div></a></div></section>
+<section class="lp-sec"><div class="lp-head"><h2>Check it yourself</h2></div><div class="lp-checks"><a class="lp-check" href="https://arbitrum-sepolia.blockscout.com/address/0x79E4bEAF41F415cE3DF55DaDe3F86423e5399030?tab=contract" target="_blank" rel="noopener"><span class="icbox"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3.500 8-7 10-3.500-2-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></span><span><b>Verified contracts</b><span class="label">Source on Blockscout, 61 tests, a security self-audit</span></span><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5h5v5M19 5l-8 8"/><path d="M11 6H6v12h12v-5"/></svg></a><a class="lp-check" href="https://explorer.testnet.chain.robinhood.com/tx/0xea4a18d20c2fc3c4ed2a46ef7681129a99b905118745ff2de9ad95609ca2ba77" target="_blank" rel="noopener"><span class="icbox"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18"/><circle cx="16.500" cy="14.500" r="1"/></svg></span><span><b>A purchase you can look up</b><span class="label">Test money; 97.5% reached the creator in one transaction</span></span><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5h5v5M19 5l-8 8"/><path d="M11 6H6v12h12v-5"/></svg></a><a class="lp-check" href="https://app.regenbazaar.com/methodology" target="_blank" rel="noopener"><span class="icbox"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="8" width="18" height="8" rx="1.500"/><path d="M7 8v3M11 8v4M15 8v3M19 8v0"/></svg></span><span><b>Open scoring method</b><span class="label">Every weight with its source, v0.2</span></span><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5h5v5M19 5l-8 8"/><path d="M11 6H6v12h12v-5"/></svg></a><a class="lp-check" href="https://github.com/Regen-Bazaar/regenbazaar-beta" target="_blank" rel="noopener"><span class="icbox"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4"/></svg></span><span><b>Open code</b><span class="label">App, scoring engine and contracts on GitHub</span></span><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5h5v5M19 5l-8 8"/><path d="M11 6H6v12h12v-5"/></svg></a></div></section>
+<section class="lp-sec" id="roadmap"><div class="lp-head row2"><div class="lp-head"><h2>Where it goes next</h2><p class="lp-lead">In order of priority. Everything runs on test networks today.</p></div><a class="textlink" href="https://app.regenbazaar.com/roadmap" target="_blank" rel="noopener"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 9.500h16M8 3v4M16 3v4"/></svg>Full roadmap</a></div>
+<div class="lp-legend"><span><i class="dot half"></i>in work</span><span><i class="dot wait"></i>not started</span></div><div class="lp-road"><div class="card lp-now"><h3 class="lp-band">Now</h3><div class="lp-ph"><span class="dot half"></span><span><b>Public beta and feedback</b><span class="label">Testers buy and tokenize without help</span></span></div><div class="lp-ph"><span class="dot half"></span><span><b>New look and levels</b><span class="label">Live in the app; public profiles and the last screens in work</span></span></div><div class="lp-ph"><span class="dot half"></span><span><b>Validator tools</b><span class="label">Accounts and workspace live; AI reading for validators next</span></span></div><div class="lp-ph"><span class="dot wait"></span><span><b>New contracts and standard stablecoins</b><span class="label">Built and switched off, not started on the site</span></span></div></div>
+<div class="card lp-ahead"><h3 class="lp-band">Next</h3><div class="lp-ph"><span class="dot wait"></span><span><b>Trust</b><span class="label">Second-party confirmation, site checks from open maps</span></span></div><div class="lp-ph"><span class="dot wait"></span><span><b>Creators without crypto</b><span class="label">Sign in by email or Telegram</span></span></div><h3 class="lp-band">Later</h3><div class="lp-ph"><span class="dot wait"></span><span><b>Buyers and AI agents</b><span class="label">Card payment, a purchase API</span></span></div><div class="lp-ph"><span class="dot wait"></span><span><b>Validator network</b><span class="label">Independent validators with a public record</span></span></div><div class="lp-ph"><span class="dot wait"></span><span><b>Mainnet</b><span class="label">Real money after an external audit</span></span></div></div></div></section>
+<section class="lp-sec" id="pilots"><div class="lp-head"><h2>Where it started</h2><p class="lp-lead">Two pilots with one organisation each tested the model before the platform. The figures are the partners’ own impact.</p></div><div class="lp-pilots"><a class="card lp-pilot" href="https://ecothailand.regenbazaar.com/" target="_blank" rel="noopener"><img src="/assets/ecothailand.jpg" alt="" width="600" height="225"><div><h3>EcoThailand<span class="visit">Visit <svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5h5v5M19 5l-8 8"/><path d="M11 6H6v12h12v-5"/></svg></span></h3><span class="label">EcoThailand Foundation, pilot on Celo</span><div class="lp-pstats"><span><b>2.5 t</b>CO₂, partner’s own estimate</span><span><b>1,000+</b>students</span><span><b>200</b>trees identified</span><span><b>300+</b>organisations took part</span></div></div></a><a class="card lp-pilot" href="https://cleanphangan.regenbazaar.com/" target="_blank" rel="noopener"><img src="/assets/cleanphangan.jpg" alt="" width="600" height="225"><div><h3>Clean Phangan<span class="visit">Visit <svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5h5v5M19 5l-8 8"/><path d="M11 6H6v12h12v-5"/></svg></span></h3><span class="label">Clean Phangan Community, pilot on Optimism</span><div class="lp-pstats"><span><b>205+</b>cleanups</span><span><b>90+ t</b>waste collected</span><span><b>5,000+</b>people took part</span><span><b>5+</b>eco programs</span></div></div></a></div><span class="label" style="margin-top:8px">Supported by public-goods rounds</span><div class="lp-logos"><span class="card lp-logo"><img src="/assets/sup-octant.svg" alt="">Octant</span><span class="card lp-logo"><img src="/assets/sup-celo.svg" alt="">Celo Public Goods</span><span class="card lp-logo"><img src="/assets/sup-gitcoin.svg" alt="">Gitcoin</span><span class="card lp-logo"><img src="/assets/sup-giveth.svg" alt="">Giveth</span><span class="card lp-logo"><img src="/assets/sup-metapool.svg" alt="">Meta Pool APAC</span><span class="card lp-logo"><img src="/assets/sup-arbitrum.svg" alt="">Glo Dollar × Arbitrum</span></div></section>
+<section class="lp-sec nob"><div class="lp-close"><div><h2>Try it in about five minutes</h2><span class="label">Test tokens come inside the buy step</span></div><div class="lp-cta" style="margin:0"><a class="btn primary" href="https://app.regenbazaar.com/marketplace" target="_blank" rel="noopener" data-ev="close_buy"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9l1.500-5h13L20 9"/><path d="M5 9v11h14V9"/><path d="M4 9h16"/><path d="M9.500 20v-6h5v6"/></svg>Buy impact</a><a class="btn secondary" href="/ngos" data-ev="close_tokenize"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6v12M6 12h12"/></svg>Tokenize my impact</a></div></div></section>
+</main><footer class="lp-foot"><div class="top"><a href="https://app.regenbazaar.com" target="_blank" rel="noopener"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9l1.500-5h13L20 9"/><path d="M5 9v11h14V9"/><path d="M4 9h16"/><path d="M9.500 20v-6h5v6"/></svg>App</a><a href="https://app.regenbazaar.com/guide" target="_blank" rel="noopener"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11"/></svg>Guide</a><a href="https://app.regenbazaar.com/roadmap" target="_blank" rel="noopener"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 9.500h16M8 3v4M16 3v4"/></svg>Roadmap</a><a href="https://github.com/Regen-Bazaar" target="_blank" rel="noopener"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4"/></svg>GitHub</a><a href="/ngos"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V11"/><path d="M12 13C12 9 9 7 5 7c0 4 3 6 7 6z"/><path d="M12 11c0-4 3-6 7-6 0 4-3 6-7 6z"/></svg>For creators</a><a href="/investors"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l9 5-9 5-9-5z"/><path d="M3 14l9 5 9-5"/></svg>For investors</a><span class="soc"><a href="mailto:info@regenbazaar.com"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 8l9 6 9-6"/></svg>Email</a><a href="https://x.com/RegenBazaar" target="_blank" rel="noopener"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>X</a><a href="https://t.me/regen_bazaar" target="_blank" rel="noopener"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l16-8-6 16-3-7z"/></svg>Telegram</a></span></div>
+<p>Test version on test networks, no real money. Impact Value is our own index, compared only inside one impact area. © 2026 Regen Bazaar. Built by <a class="inl" href="https://paulburg.com/" target="_blank" rel="noopener">Paul Burg</a>.</p></footer><script>
+(function () {
+  var b = document.querySelector('.menubtn'), m = document.getElementById('menu');
+  if (b && m) {
+    b.addEventListener('click', function () {
+      var open = b.getAttribute('aria-expanded') !== 'true';
+      b.setAttribute('aria-expanded', String(open));
+      m.hidden = !open;
+    });
+    m.addEventListener('click', function (e) { if (e.target.closest('a')) { b.setAttribute('aria-expanded', 'false'); m.hidden = true; } });
+  }
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest('[data-ev]');
+    if (el && window.gtag) gtag('event', 'cta_click', { cta: el.getAttribute('data-ev'), page: location.pathname });
+  });
+})();
+</script>
+</body>
 </html>

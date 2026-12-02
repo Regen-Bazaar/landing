@@ -6,11 +6,12 @@ Public landing site for [Regen Bazaar](https://www.regenbazaar.com), a marketpla
 
 ## Pages
 - `index.html` — home
-- `investors.html`: investor thesis, market, traction
-- `ngos.html` — for NGOs & communities (how to tokenize impact)
+- `investors.html`: investor overview
+- `ngos.html`: for creators (how to tokenize impact, application form)
+- `404.html`: not-found page
 
 ## Stack
-- Static HTML + CSS (`investors.css`, `pages.css`), assets in `assets/`
+- Static HTML + one stylesheet (`site.css`), assets in `assets/` (`/assets/*` is cached for a year, so new or changed images get new file names)
 - Cloudflare Pages Functions in `functions/` (Telegram-backed contact & application forms)
 - Hosted on Cloudflare Pages (project `regenbazaar`); headers in `_headers`, rewrites in `_redirects`
 - `api/`, `vercel.json`, `.vercelignore`: old Vercel setup, kept only as rollback until mid-December 2026

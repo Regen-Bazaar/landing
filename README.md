@@ -1,11 +1,9 @@
-# Regen Bazaar — Marketing Site
+# Regen Bazaar website
 
-Public landing site for [Regen Bazaar](https://www.regenbazaar.com), a marketplace that turns verified real-world impact (RWI) into a tradable on-chain asset class: for creators (NGOs, communities and individuals) to tokenize impact, and for buyers to purchase it.
-
-**Live:** https://www.regenbazaar.com
+Source of [www.regenbazaar.com](https://www.regenbazaar.com). Regen Bazaar is where creators (NGOs, informal groups and individuals) tokenize impact they have already delivered, and where buyers purchase it. The app itself is at [app.regenbazaar.com](https://app.regenbazaar.com), a public beta on test networks; its code is in [regenbazaar-beta](https://github.com/Regen-Bazaar/regenbazaar-beta).
 
 ## Pages
-- `index.html` — home
+- `index.html`: home
 - `investors.html`: investor overview
 - `ngos.html`: for creators (how to tokenize impact, application form)
 - `404.html`: not-found page
@@ -32,12 +30,12 @@ npx wrangler@4.143.0 pages dev dist   # serves the site + functions/ locally
 The static pages also open directly in a browser, but `/api/contact` and `/api/apply` need the Pages Functions runtime and the environment variables below.
 
 ## Environment variables
-See `.env.example`. The `functions/` handlers read everything from the environment — no secrets are committed.
+See `.env.example`. The `functions/` handlers read everything from the environment, and no secrets are committed.
 
 | Variable | Purpose |
 |----------|---------|
 | `TELEGRAM_BOT_TOKEN` | Bot token from @BotFather |
 | `TELEGRAM_OWNER_CHAT_ID` | Where investor enquiries are delivered |
-| `TELEGRAM_GROUP_CHAT_ID` | Group/chat for NGO applications |
+| `TELEGRAM_GROUP_CHAT_ID` | Group or chat for creator applications |
 | `TELEGRAM_TOPIC_ID` | Forum topic id (optional) |
 | `ALLOWED_ORIGINS` | Comma-separated allowed origins |

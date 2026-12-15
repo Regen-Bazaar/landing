@@ -1,11 +1,11 @@
 # Regen Bazaar website
 
-Source of [www.regenbazaar.com](https://www.regenbazaar.com). Regen Bazaar is where creators (NGOs, informal groups and individuals) tokenize impact they have already delivered, and where buyers purchase it. The app itself is at [app.regenbazaar.com](https://app.regenbazaar.com), a public beta on test networks; its code is in [regenbazaar-beta](https://github.com/Regen-Bazaar/regenbazaar-beta).
+Source of [www.regenbazaar.com](https://www.regenbazaar.com). Regen Bazaar is where organisations, communities and individuals tokenize impact they have already delivered, and where buyers purchase it. The app itself is at [app.regenbazaar.com](https://app.regenbazaar.com), a public beta on test networks; its code is in [regenbazaar-beta](https://github.com/Regen-Bazaar/regenbazaar-beta).
 
 ## Pages
 - `index.html`: home
 - `investors.html`: investor overview
-- `ngos.html`: for creators (how to tokenize impact, application form)
+- `ngos.html`: for impact creators (how to tokenize impact, application form)
 - `404.html`: not-found page
 
 ## Stack
@@ -36,6 +36,6 @@ See `.env.example`. The `functions/` handlers read everything from the environme
 |----------|---------|
 | `TELEGRAM_BOT_TOKEN` | Bot token from @BotFather |
 | `TELEGRAM_OWNER_CHAT_ID` | Where investor enquiries are delivered |
-| `TELEGRAM_GROUP_CHAT_ID` | Group or chat for creator applications |
+| `TELEGRAM_GROUP_CHAT_ID` | Group or chat for impact creator applications |
 | `TELEGRAM_TOPIC_ID` | Forum topic id (optional) |
 | `ALLOWED_ORIGINS` | Comma-separated allowed origins |
